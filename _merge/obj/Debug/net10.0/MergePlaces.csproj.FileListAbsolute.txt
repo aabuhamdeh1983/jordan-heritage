@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\jordan-heritage\_merge\bin\Debug\net10.0\MergePlaces.exe
+C:\Users\user\source\repos\jordan-heritage\_merge\bin\Debug\net10.0\MergePlaces.deps.json
+C:\Users\user\source\repos\jordan-heritage\_merge\bin\Debug\net10.0\MergePlaces.runtimeconfig.json
+C:\Users\user\source\repos\jordan-heritage\_merge\bin\Debug\net10.0\MergePlaces.runtimeconfig.dev.json
+C:\Users\user\source\repos\jordan-heritage\_merge\bin\Debug\net10.0\MergePlaces.dll
+C:\Users\user\source\repos\jordan-heritage\_merge\bin\Debug\net10.0\MergePlaces.pdb
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.AssemblyInfo.cs
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.dll
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\refint\MergePlaces.dll
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.pdb
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePlaces.genruntimeconfig.cache
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\ref\MergePlaces.dll
+C:\Users\user\source\repos\jordan-heritage\_merge\obj\Debug\net10.0\MergePla.D4B3A0DF.Up2Date

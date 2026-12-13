@@ -1,0 +1,952 @@
+{
+  "places": [
+    {
+      "id": "abila",
+      "name": "Abila",
+      "arabic": "\u0623\u0628\u064A\u0644\u0627",
+      "kind": "historic",
+      "region": "Irbid",
+      "lat": 32.6820216,
+      "lng": 35.8683074,
+      "summary": "A Decapolis city near the Yarmouk, with columns, rock-cut tombs, and the remains of churches.",
+      "summaryAr": "\u0645\u062F\u064A\u0646\u0629 \u0645\u0646 \u0645\u062F\u0646 \u0627\u0644\u062F\u064A\u0643\u0627\u0628\u0648\u0644\u064A\u0633 \u0642\u0631\u0628 \u0627\u0644\u064A\u0631\u0645\u0648\u0643\u060C \u0641\u064A\u0647\u0627 \u0623\u0639\u0645\u062F\u0629 \u0648\u0642\u0628\u0648\u0631 \u0645\u062D\u0641\u0648\u0631\u0629 \u0641\u064A \u0627\u0644\u0635\u062E\u0631 \u0648\u0628\u0642\u0627\u064A\u0627 \u0643\u0646\u0627\u0626\u0633.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Abila_%28Decapolis%29.jpg/960px-Abila_%28Decapolis%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Abila",
+          "credit": "Bashar Tabbah, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "ajloun-castle",
+      "name": "Ajloun Castle",
+      "arabic": "\u0642\u0644\u0639\u0629 \u0639\u062C\u0644\u0648\u0646",
+      "kind": "historic",
+      "region": "Ajloun",
+      "lat": 32.3252401,
+      "lng": 35.7273426,
+      "summary": "Ayyubid castle on a hill above the Jordan Valley, built in the 12th century.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0623\u064A\u0648\u0628\u064A\u0629 \u0639\u0644\u0649 \u062A\u0644\u0651 \u064A\u0637\u0644 \u0639\u0644\u0649 \u0648\u0627\u062F\u064A \u0627\u0644\u0623\u0631\u062F\u0646\u060C \u0628\u064F\u0646\u064A\u062A \u0641\u064A \u0627\u0644\u0642\u0631\u0646 \u0627\u0644\u062B\u0627\u0646\u064A \u0639\u0634\u0631.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ajloun_Castle.jpg/960px-Ajloun_Castle.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Ajloun Castle",
+          "credit": "Hiking in Jordan website and guidebook, CC BY-SA 2.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ajloun_Castle_1.jpg/960px-Ajloun_Castle_1.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Ajloun Castle",
+          "credit": "Uwe Brodrecht, CC BY-SA 2.0"
+        }
+      ]
+    },
+    {
+      "id": "ajloun-forest",
+      "name": "Ajloun Forest Reserve",
+      "arabic": "\u0645\u062D\u0645\u064A\u0629 \u063A\u0627\u0628\u0627\u062A \u0639\u062C\u0644\u0648\u0646",
+      "kind": "nature",
+      "region": "Ajloun",
+      "lat": 32.3803831,
+      "lng": 35.7469866,
+      "summary": "Oak woodland reserve in the northern highlands, with trails through evergreen forest.",
+      "summaryAr": "\u0645\u062D\u0645\u064A\u0629 \u0645\u0646 \u063A\u0627\u0628\u0627\u062A \u0627\u0644\u0633\u0646\u062F\u064A\u0627\u0646 \u0641\u064A \u0627\u0644\u0645\u0631\u062A\u0641\u0639\u0627\u062A \u0627\u0644\u0634\u0645\u0627\u0644\u064A\u0629\u060C \u0648\u0641\u064A\u0647\u0627 \u0645\u0633\u0627\u0631\u0627\u062A \u0628\u064A\u0646 \u0627\u0644\u0623\u0634\u062C\u0627\u0631 \u0627\u0644\u062F\u0627\u0626\u0645\u0629 \u0627\u0644\u062E\u0636\u0631\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ajlun_Green.jpg/960px-Ajlun_Green.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Ajloun Forest Reserve",
+          "credit": "Smart Viral at English Wikipedia, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/BlacIris.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail_unscaled",
+          "alt": "Ajloun Forest Reserve",
+          "credit": "en:User:Smart Viral, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "wuayra",
+      "name": "Al-Wu\u0027ayra Fort",
+      "arabic": "\u0642\u0644\u0639\u0629 \u0627\u0644\u0648\u0639\u064A\u0631\u0629",
+      "kind": "historic",
+      "region": "Ma\u0027an",
+      "lat": 30.331172,
+      "lng": 35.466454,
+      "summary": "Crusader fort on the ridge north of Petra, guarding the road into Wadi Musa.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0635\u0644\u064A\u0628\u064A\u0629 \u0639\u0644\u0649 \u0627\u0644\u062D\u0627\u0641\u0629 \u0627\u0644\u0634\u0645\u0627\u0644\u064A\u0629 \u0644\u0644\u0628\u062A\u0631\u0627\u0621\u060C \u0643\u0627\u0646\u062A \u062A\u062D\u0631\u0633 \u0627\u0644\u0637\u0631\u064A\u0642 \u0625\u0644\u0649 \u0648\u0627\u062F\u064A \u0645\u0648\u0633\u0649.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wu%E2%80%99era_Castle_%28Interior%29.jpg/960px-Wu%E2%80%99era_Castle_%28Interior%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Al-Wu\u0027ayra Fort",
+          "credit": "Bashar Tabbah, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Wu%E2%80%99era_Castle.jpg/960px-Wu%E2%80%99era_Castle.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Al-Wu\u0027ayra Fort",
+          "credit": "Bashar Tabbah, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "amman-citadel",
+      "name": "Amman Citadel",
+      "arabic": "\u062C\u0628\u0644 \u0627\u0644\u0642\u0644\u0639\u0629",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.9544825,
+      "lng": 35.936707,
+      "summary": "The ancient acropolis of Amman, with the Temple of Hercules and the Umayyad palace.",
+      "summaryAr": "\u0623\u0643\u0631\u0648\u0628\u0648\u0644 \u0639\u0645\u0651\u0627\u0646 \u0627\u0644\u0642\u062F\u064A\u0645\u060C \u0648\u0641\u064A\u0647 \u0645\u0639\u0628\u062F \u0647\u0631\u0642\u0644 \u0648\u0627\u0644\u0642\u0635\u0631 \u0627\u0644\u0623\u0645\u0648\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amman_Citadel.jpg/960px-Amman_Citadel.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Amman Citadel",
+          "credit": "David Bjorgen, CC BY 2.5"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20100923_amman04.JPG/960px-20100923_amman04.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Amman Citadel",
+          "credit": "Jean Housen, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "aqaba",
+      "name": "Aqaba",
+      "arabic": "\u0627\u0644\u0639\u0642\u0628\u0629",
+      "kind": "coast",
+      "region": "Aqaba",
+      "lat": 29.5266483,
+      "lng": 35.0075433,
+      "summary": "Jordan\u0027s Red Sea city, the port for the coast, the reefs, and the road south to Wadi Rum.",
+      "summaryAr": "\u0645\u062F\u064A\u0646\u0629 \u0627\u0644\u0623\u0631\u062F\u0646 \u0639\u0644\u0649 \u0627\u0644\u0628\u062D\u0631 \u0627\u0644\u0623\u062D\u0645\u0631\u060C \u0648\u0645\u0646\u0647\u0627 \u0627\u0644\u0633\u0627\u062D\u0644 \u0648\u0627\u0644\u0634\u0639\u0627\u0628 \u0648\u0627\u0644\u0637\u0631\u064A\u0642 \u0625\u0644\u0649 \u0648\u0627\u062F\u064A \u0631\u0645.",
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ayla02.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail_unscaled",
+          "alt": "Aqaba",
+          "credit": "Tarek7, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Early_church_of_Aqaba04.jpg/960px-Early_church_of_Aqaba04.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Aqaba",
+          "credit": "Utilisateur:Bel Adone, Public domain"
+        }
+      ]
+    },
+    {
+      "id": "aqaba-fort",
+      "name": "Aqaba Fort",
+      "arabic": "\u0642\u0644\u0639\u0629 \u0627\u0644\u0639\u0642\u0628\u0629",
+      "kind": "historic",
+      "region": "Aqaba",
+      "lat": 29.5213669,
+      "lng": 35.0020412,
+      "summary": "Mamluk fort beside the old town, later a landmark of the Great Arab Revolt.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0645\u0645\u0644\u0648\u0643\u064A\u0629 \u0628\u062C\u0627\u0646\u0628 \u0627\u0644\u0628\u0644\u062F\u0629 \u0627\u0644\u0642\u062F\u064A\u0645\u0629\u060C \u0635\u0627\u0631\u062A \u0644\u0627\u062D\u0642\u0627\u064B \u0645\u0639\u0644\u0645\u0627\u064B \u0645\u0646 \u0645\u0639\u0627\u0644\u0645 \u0627\u0644\u062B\u0648\u0631\u0629 \u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0627\u0644\u0643\u0628\u0631\u0649.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20100927_aqaba026.JPG/960px-20100927_aqaba026.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Aqaba Fort",
+          "credit": "Jean Housen, CC BY 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Aqaba_Fort.jpg/960px-Aqaba_Fort.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Aqaba Fort",
+          "credit": "Michael Goodine, CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "name": "As-Salt",
+      "arabic": "\u0627\u0644\u0633\u0644\u0637",
+      "kind": "historic",
+      "region": "Balqa",
+      "lat": 32.0390779,
+      "lng": 35.7269843,
+      "summary": "Ottoman hill town of yellow limestone west of Amman, listed as a World Heritage city.",
+      "summaryAr": "\u0628\u0644\u062F\u0629 \u062C\u0628\u0644\u064A\u0629 \u0639\u062B\u0645\u0627\u0646\u064A\u0629 \u0645\u0646 \u0627\u0644\u062D\u062C\u0631 \u0627\u0644\u0623\u0635\u0641\u0631 \u063A\u0631\u0628 \u0639\u0645\u0651\u0627\u0646\u060C \u0648\u0645\u062F\u0631\u062C\u0629 \u0639\u0644\u0649 \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u062A\u0631\u0627\u062B \u0627\u0644\u0639\u0627\u0644\u0645\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Al-Salt_City.jpg/960px-Al-Salt_City.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "As-Salt",
+          "credit": "Hassan Bushnaq, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/As_Salt_Old_town_stairs.JPG/960px-As_Salt_Old_town_stairs.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "As-Salt",
+          "credit": "Freedom\u0027s Falcon, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "azraq-wetland",
+      "name": "Azraq Wetland Reserve",
+      "arabic": "\u0645\u062D\u0645\u064A\u0629 \u0627\u0644\u0623\u0632\u0631\u0642",
+      "kind": "nature",
+      "region": "Zarqa",
+      "lat": 31.8337705,
+      "lng": 36.8212902,
+      "summary": "Desert oasis marsh at Azraq, a resting place for birds crossing the eastern desert.",
+      "summaryAr": "\u0648\u0627\u062D\u0629 \u0648\u0645\u0633\u062A\u0646\u0642\u0639 \u0641\u064A \u0627\u0644\u0623\u0632\u0631\u0642\u060C \u0645\u062D\u0637\u0629 \u0627\u0633\u062A\u0631\u0627\u062D\u0629 \u0644\u0644\u0637\u064A\u0648\u0631 \u0627\u0644\u0639\u0627\u0628\u0631\u0629 \u0644\u0644\u0635\u062D\u0631\u0627\u0621 \u0627\u0644\u0634\u0631\u0642\u064A\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Azraq_view.jpg/960px-Azraq_view.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Azraq Wetland Reserve",
+          "credit": "Ldud at English Wikipedia, CC BY 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Azraq_reception.jpg/960px-Azraq_reception.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Azraq Wetland Reserve",
+          "credit": "Ldud ( talk ) ( Uploads ), CC BY 3.0"
+        }
+      ]
+    },
+    {
+      "id": "baptism",
+      "name": "Baptism Site",
+      "arabic": "\u0627\u0644\u0645\u063A\u0637\u0633",
+      "kind": "sacred",
+      "region": "Balqa",
+      "lat": 31.8370047,
+      "lng": 35.5466425,
+      "summary": "Bethany Beyond the Jordan, on the east bank of the river, a World Heritage pilgrimage place.",
+      "summaryAr": "\u0628\u064A\u062A \u0639\u0646\u064A\u0627 \u0639\u0628\u0631 \u0627\u0644\u0623\u0631\u062F\u0646\u060C \u0639\u0644\u0649 \u0627\u0644\u0636\u0641\u0629 \u0627\u0644\u0634\u0631\u0642\u064A\u0629 \u0644\u0644\u0646\u0647\u0631\u060C \u0645\u0648\u0642\u0639 \u062D\u062C \u0645\u062F\u0631\u062C \u0639\u0644\u0649 \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u062A\u0631\u0627\u062B \u0627\u0644\u0639\u0627\u0644\u0645\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bethany_%285%29.JPG/960px-Bethany_%285%29.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Baptism Site",
+          "credit": "Producer ( talk ), CC BY 2.5"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sapsaphas_Madaba.jpg/960px-Sapsaphas_Madaba.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Baptism Site",
+          "credit": "No machine-readable author provided. Disdero assumed (based on copyright claims)., CC BY-SA 2.5"
+        }
+      ]
+    },
+    {
+      "id": "busayra",
+      "name": "Busayra",
+      "arabic": "\u0628\u0635\u064A\u0631\u0627",
+      "kind": "historic",
+      "region": "Tafilah",
+      "lat": 30.738463,
+      "lng": 35.606386,
+      "summary": "Iron Age town on a spur above the Dana valley, linked with the Edomite kingdom.",
+      "summaryAr": "\u0628\u0644\u062F\u0629 \u0645\u0646 \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u062D\u062F\u064A\u062F\u064A \u0639\u0644\u0649 \u0646\u062A\u0648\u0621 \u064A\u0637\u0644 \u0639\u0644\u0649 \u0648\u0627\u062F\u064A \u0636\u0627\u0646\u0627\u060C \u0648\u062A\u0631\u062A\u0628\u0637 \u0628\u0645\u0645\u0644\u0643\u0629 \u0623\u062F\u0648\u0645.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bazra.JPG/960px-Bazra.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Busayra",
+          "credit": "No machine-readable author provided. Uri~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "dana",
+      "name": "Dana Biosphere Reserve",
+      "arabic": "\u0645\u062D\u0645\u064A\u0629 \u0636\u0627\u0646\u0627",
+      "kind": "nature",
+      "region": "Tafilah",
+      "lat": 30.6751,
+      "lng": 35.6105384,
+      "summary": "Reserve of villages, cliffs, and the long drop toward Wadi Araba. The pin is Dana village.",
+      "summaryAr": "\u0645\u062D\u0645\u064A\u0629 \u0645\u0646 \u0627\u0644\u0642\u0631\u0649 \u0648\u0627\u0644\u0645\u0646\u062D\u062F\u0631\u0627\u062A \u0648\u0627\u0644\u0647\u0628\u0648\u0637 \u0627\u0644\u0637\u0648\u064A\u0644 \u0646\u062D\u0648 \u0648\u0627\u062F\u064A \u0639\u0631\u0628\u0629. \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0639\u0646\u062F \u0642\u0631\u064A\u0629 \u0636\u0627\u0646\u0627.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dana_Reserve_02.jpg/960px-Dana_Reserve_02.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Dana Biosphere Reserve",
+          "credit": "Bernard Gagnon, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Dana_Reserve_03.jpg/960px-Dana_Reserve_03.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Dana Biosphere Reserve",
+          "credit": "Bernard Gagnon, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "dead-sea",
+      "name": "Dead Sea",
+      "arabic": "\u0627\u0644\u0628\u062D\u0631 \u0627\u0644\u0645\u064A\u062A",
+      "kind": "nature",
+      "region": "Madaba",
+      "lat": 31.6406337,
+      "lng": 35.5746844,
+      "summary": "The salt lake at the bottom of the Jordan Rift. The pin is on the eastern shore.",
+      "summaryAr": "\u0627\u0644\u0628\u062D\u064A\u0631\u0629 \u0627\u0644\u0645\u0627\u0644\u062D\u0629 \u0641\u064A \u0642\u0627\u0639 \u062D\u0641\u0631\u0629 \u0627\u0644\u0627\u0646\u0647\u062F\u0627\u0645. \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0637\u0626 \u0627\u0644\u0634\u0631\u0642\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Dead_Sea_beach_00.JPG/960px-Dead_Sea_beach_00.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Dead Sea",
+          "credit": "\u0644\u0627 \u0631\u0648\u0633\u0627, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dead_Sea_Galilee.jpg/960px-Dead_Sea_Galilee.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Dead Sea",
+          "credit": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "dibeen",
+      "name": "Dibeen Forest Reserve",
+      "arabic": "\u0645\u062D\u0645\u064A\u0629 \u062F\u0628\u064A\u0646",
+      "kind": "nature",
+      "region": "Jerash",
+      "lat": 32.2440628,
+      "lng": 35.8284526,
+      "summary": "Pine forest reserve in the hills south of Jerash.",
+      "summaryAr": "\u0645\u062D\u0645\u064A\u0629 \u063A\u0627\u0628\u0627\u062A \u0627\u0644\u0635\u0646\u0648\u0628\u0631 \u0641\u064A \u0627\u0644\u062A\u0644\u0627\u0644 \u062C\u0646\u0648\u0628 \u062C\u0631\u0634.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dibeen_Forest_Reserve.jpg/960px-Dibeen_Forest_Reserve.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Dibeen Forest Reserve",
+          "credit": "The original uploader was Ldud at English Wikipedia ., CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dibeen_Trees.jpg/960px-Dibeen_Trees.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Dibeen Forest Reserve",
+          "credit": "The original uploader was Ldud at English Wikipedia ., CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "feynan",
+      "name": "Feynan",
+      "arabic": "\u0641\u064A\u0646\u0627\u0646",
+      "kind": "historic",
+      "region": "Aqaba",
+      "lat": 30.6132671,
+      "lng": 35.4474559,
+      "summary": "Ancient copper-mining landscape in Wadi Feynan, where the plateau meets Wadi Araba.",
+      "summaryAr": "\u0645\u0646\u0637\u0642\u0629 \u062A\u0639\u062F\u064A\u0646 \u0646\u062D\u0627\u0633 \u0642\u062F\u064A\u0645\u0629 \u0641\u064A \u0648\u0627\u062F\u064A \u0641\u064A\u0646\u0627\u0646\u060C \u062D\u064A\u062B \u062A\u0644\u062A\u0642\u064A \u0627\u0644\u0647\u0636\u0628\u0629 \u0628\u0648\u0627\u062F\u064A \u0639\u0631\u0628\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wadi_Feynan%2C_May_2014.jpg/960px-Wadi_Feynan%2C_May_2014.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Feynan",
+          "credit": "Joe Roe, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Jordan1537.jpg/960px-Jordan1537.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Feynan",
+          "credit": "Michael Gunther, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "humayma",
+      "name": "Humayma",
+      "arabic": "\u0627\u0644\u062D\u0645\u064A\u0645\u0629",
+      "kind": "historic",
+      "region": "Aqaba",
+      "lat": 29.9531378,
+      "lng": 35.3480564,
+      "summary": "Nabataean and Roman settlement in the Hisma, supplied by a long ancient aqueduct.",
+      "summaryAr": "\u0645\u0633\u062A\u0648\u0637\u0646\u0629 \u0646\u0628\u0637\u064A\u0629 \u0648\u0631\u0648\u0645\u0627\u0646\u064A\u0629 \u0641\u064A \u0627\u0644\u062D\u0633\u0645\u0649\u060C \u0643\u0627\u0646\u062A \u062A\u0635\u0644\u0647\u0627 \u0642\u0646\u0627\u0629 \u0645\u0627\u0626\u064A\u0629 \u0642\u062F\u064A\u0645\u0629 \u0637\u0648\u064A\u0644\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Humeima.jpg/960px-Humeima.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Humayma",
+          "credit": "Bashar Tabbah, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/HumaymaSite.jpg/960px-HumaymaSite.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Humayma",
+          "credit": "AugustusintheEast, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "jabal-haroun",
+      "name": "Jabal Haroun",
+      "arabic": "\u062C\u0628\u0644 \u0647\u0627\u0631\u0648\u0646",
+      "kind": "sacred",
+      "region": "Ma\u0027an",
+      "lat": 30.316791,
+      "lng": 35.406715,
+      "summary": "The mountain southwest of Petra traditionally revered as the burial place of Aaron.",
+      "summaryAr": "\u0627\u0644\u062C\u0628\u0644 \u062C\u0646\u0648\u0628 \u063A\u0631\u0628 \u0627\u0644\u0628\u062A\u0631\u0627\u0621\u060C \u0648\u064A\u064F\u062C\u0644\u0651 \u062A\u0642\u0644\u064A\u062F\u064A\u0627\u064B \u0628\u0648\u0635\u0641\u0647 \u0645\u062F\u0641\u0646 \u0627\u0644\u0646\u0628\u064A \u0647\u0627\u0631\u0648\u0646.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Shrine_on_Mt_Aaron.jpg/960px-Shrine_on_Mt_Aaron.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Jabal Haroun",
+          "credit": "Joneikifi, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Aaron%27s_tomb.jpg/960px-Aaron%27s_tomb.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Jabal Haroun",
+          "credit": "Joneikifi, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "jerash",
+      "name": "Jerash",
+      "arabic": "\u062C\u0631\u0634",
+      "kind": "historic",
+      "region": "Jerash",
+      "lat": 32.278448,
+      "lng": 35.8896803,
+      "summary": "Roman Gerasa, with its oval plaza, colonnaded streets, temples, and theatres.",
+      "summaryAr": "\u062C\u0631\u0627\u0633\u0627 \u0627\u0644\u0631\u0648\u0645\u0627\u0646\u064A\u0629\u060C \u0628\u0633\u0627\u062D\u062A\u0647\u0627 \u0627\u0644\u0628\u064A\u0636\u0648\u064A\u0629 \u0648\u0634\u0648\u0627\u0631\u0639\u0647\u0627 \u0630\u0627\u062A \u0627\u0644\u0623\u0639\u0645\u062F\u0629 \u0648\u0645\u0639\u0627\u0628\u062F\u0647\u0627 \u0648\u0645\u0633\u0627\u0631\u062D\u0647\u0627.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg/960px-Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Jerash",
+          "credit": "Petar Milo\u0161evi\u0107, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Place_ovale_de_Gerasa_new.JPG/960px-Place_ovale_de_Gerasa_new.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Jerash",
+          "credit": "Azurfrog, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "jordan-museum",
+      "name": "Jordan Museum",
+      "arabic": "\u0645\u062A\u062D\u0641 \u0627\u0644\u0623\u0631\u062F\u0646",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.9456069,
+      "lng": 35.9271091,
+      "summary": "The national museum of Jordan\u0027s archaeology, from earliest settlement through the Islamic eras.",
+      "summaryAr": "\u0627\u0644\u0645\u062A\u062D\u0641 \u0627\u0644\u0648\u0637\u0646\u064A \u0644\u0622\u062B\u0627\u0631 \u0627\u0644\u0623\u0631\u062F\u0646\u060C \u0645\u0646 \u0623\u0642\u062F\u0645 \u0627\u0644\u0627\u0633\u062A\u0642\u0631\u0627\u0631 \u062D\u062A\u0649 \u0627\u0644\u0639\u0635\u0648\u0631 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_Jordan_Museum.jpg/960px-The_Jordan_Museum.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Jordan Museum",
+          "credit": "Dan Palraz, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/The_Jordan_Museum%2C_Amman.jpg/960px-The_Jordan_Museum%2C_Amman.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Jordan Museum",
+          "credit": "Dan Palraz, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "karak",
+      "name": "Karak Castle",
+      "arabic": "\u0642\u0644\u0639\u0629 \u0627\u0644\u0643\u0631\u0643",
+      "kind": "historic",
+      "region": "Karak",
+      "lat": 31.180568,
+      "lng": 35.7016381,
+      "summary": "Crusader castle on the King\u0027s Highway, overlooking the route between the plateau and the Dead Sea.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0635\u0644\u064A\u0628\u064A\u0629 \u0639\u0644\u0649 \u0637\u0631\u064A\u0642 \u0627\u0644\u0645\u0644\u0648\u0643\u060C \u062A\u0637\u0644 \u0639\u0644\u0649 \u0627\u0644\u0637\u0631\u064A\u0642 \u0628\u064A\u0646 \u0627\u0644\u0647\u0636\u0628\u0629 \u0648\u0627\u0644\u0628\u062D\u0631 \u0627\u0644\u0645\u064A\u062A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kerak_BW_1.JPG/960px-Kerak_BW_1.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Karak Castle",
+          "credit": "Berthold Werner, CC BY 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kerak%2C_pohled_na_hrad_v_noci.jpg/960px-Kerak%2C_pohled_na_hrad_v_noci.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Karak Castle",
+          "credit": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my..., CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "little-petra",
+      "name": "Little Petra",
+      "arabic": "\u0627\u0644\u0633\u064A\u0642 \u0627\u0644\u0628\u0627\u0631\u062F",
+      "kind": "historic",
+      "region": "Ma\u0027an",
+      "lat": 30.3740772,
+      "lng": 35.4480326,
+      "summary": "A smaller Nabataean site of rock-cut chambers, also called Siq al-Barid, north of Petra.",
+      "summaryAr": "\u0645\u0648\u0642\u0639 \u0646\u0628\u0637\u064A \u0623\u0635\u063A\u0631\u060C \u0641\u064A\u0647 \u063A\u0631\u0641 \u0645\u062D\u0641\u0648\u0631\u0629 \u0641\u064A \u0627\u0644\u0635\u062E\u0631\u060C \u0648\u064A\u064F\u0633\u0645\u0649 \u0623\u064A\u0636\u0627\u064B \u0627\u0644\u0633\u064A\u0642 \u0627\u0644\u0628\u0627\u0631\u062F\u060C \u0634\u0645\u0627\u0644 \u0627\u0644\u0628\u062A\u0631\u0627\u0621.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Siq_al-Berid_04.jpg/960px-Siq_al-Berid_04.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Little Petra",
+          "credit": "Bernard Gagnon, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Siiq_al-Bariid%2C_Little_Petra%2C_Jordan.jpg/960px-Siiq_al-Bariid%2C_Little_Petra%2C_Jordan.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Little Petra",
+          "credit": "Daniel Case, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "madaba",
+      "name": "Madaba Mosaic Map",
+      "arabic": "\u062E\u0627\u0631\u0637\u0629 \u0645\u0627\u062F\u0628\u0627",
+      "kind": "sacred",
+      "region": "Madaba",
+      "lat": 31.7176933,
+      "lng": 35.7941255,
+      "summary": "The sixth-century mosaic map of the Holy Land, set in the floor of the Church of St George.",
+      "summaryAr": "\u062E\u0631\u064A\u0637\u0629 \u0641\u0633\u064A\u0641\u0633\u0627\u0626\u064A\u0629 \u0644\u0644\u0623\u0631\u0627\u0636\u064A \u0627\u0644\u0645\u0642\u062F\u0633\u0629 \u0645\u0646 \u0627\u0644\u0642\u0631\u0646 \u0627\u0644\u0633\u0627\u062F\u0633\u060C \u0641\u064A \u0623\u0631\u0636\u064A\u0629 \u0643\u0646\u064A\u0633\u0629 \u0627\u0644\u0642\u062F\u064A\u0633 \u062C\u0627\u0648\u0631\u062C\u064A\u0648\u0633.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Palmer_%26_Guthe_image_of_the_Medaba_map.jpg/960px-Palmer_%26_Guthe_image_of_the_Medaba_map.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Madaba Mosaic Map",
+          "credit": "Paul Palmer, architect in Jerusalem Guthe, Friedrich Wilhelm Leopold Hermann (* 10.5.1849 Westerlinde (Brau..., Public domain"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Madaba_map.jpg/960px-Madaba_map.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Madaba Mosaic Map",
+          "credit": "Unknown author Unknown author, Public domain"
+        }
+      ]
+    },
+    {
+      "id": "main",
+      "name": "Ma\u0027in Hot Springs",
+      "arabic": "\u062D\u0645\u0627\u0645\u0627\u062A \u0645\u0627\u0639\u064A\u0646",
+      "kind": "nature",
+      "region": "Madaba",
+      "lat": 31.6087651,
+      "lng": 35.6120956,
+      "summary": "Hot mineral waterfalls in the canyon that drops from the Madaba plateau toward the Dead Sea.",
+      "summaryAr": "\u0634\u0644\u0627\u0644\u0627\u062A \u0645\u064A\u0627\u0647 \u0645\u0639\u062F\u0646\u064A\u0629 \u062D\u0627\u0631\u0629 \u0641\u064A \u0627\u0644\u0648\u0627\u062F\u064A \u0627\u0644\u0647\u0627\u0628\u0637 \u0645\u0646 \u0647\u0636\u0628\u0629 \u0645\u0627\u062F\u0628\u0627 \u0646\u062D\u0648 \u0627\u0644\u0628\u062D\u0631 \u0627\u0644\u0645\u064A\u062A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ma%27in_Hot_Springs2.JPG/960px-Ma%27in_Hot_Springs2.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Ma\u0027in Hot Springs",
+          "credit": "Mervat Salman, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "nebo",
+      "name": "Mount Nebo",
+      "arabic": "\u062C\u0628\u0644 \u0646\u064A\u0628\u0648",
+      "kind": "sacred",
+      "region": "Madaba",
+      "lat": 31.7681678,
+      "lng": 35.725269,
+      "summary": "Summit traditionally identified as the place from which Moses saw the land across the valley.",
+      "summaryAr": "\u0627\u0644\u0642\u0645\u0629 \u0627\u0644\u062A\u064A \u064A\u064F\u0639\u0631\u064E\u0641 \u062A\u0642\u0644\u064A\u062F\u064A\u0627\u064B \u0623\u0646\u0647\u0627 \u0627\u0644\u0645\u0643\u0627\u0646 \u0627\u0644\u0630\u064A \u0645\u0646\u0647 \u0631\u0623\u0649 \u0645\u0648\u0633\u0649 \u0627\u0644\u0623\u0631\u0636 \u0639\u0628\u0631 \u0627\u0644\u0648\u0627\u062F\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Nebo_BW_6.JPG/960px-Mount_Nebo_BW_6.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Mount Nebo",
+          "credit": "Berthold Werner, CC BY 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nebo04%28js%29.jpg/960px-Nebo04%28js%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Mount Nebo",
+          "credit": "Jerzy Strzelecki, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "mujib",
+      "name": "Mujib Biosphere Reserve",
+      "arabic": "\u0645\u062D\u0645\u064A\u0629 \u0627\u0644\u0645\u0648\u062C\u0628",
+      "kind": "nature",
+      "region": "Madaba",
+      "lat": 31.4997233,
+      "lng": 35.6025615,
+      "summary": "Canyon reserve where the Mujib river cuts from the plateau down to the Dead Sea.",
+      "summaryAr": "\u0645\u062D\u0645\u064A\u0629 \u0623\u0648\u062F\u064A\u0629 \u064A\u0646\u062D\u062F\u0631 \u0641\u064A\u0647\u0627 \u0646\u0647\u0631 \u0627\u0644\u0645\u0648\u062C\u0628 \u0645\u0646 \u0627\u0644\u0647\u0636\u0628\u0629 \u0625\u0644\u0649 \u0627\u0644\u0628\u062D\u0631 \u0627\u0644\u0645\u064A\u062A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/WadiMujib-Canyon.jpg/960px-WadiMujib-Canyon.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Mujib Biosphere Reserve",
+          "credit": "YousefTOmar, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Wadi_Mujib2.jpeg/960px-Wadi_Mujib2.jpeg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Mujib Biosphere Reserve",
+          "credit": "Effi Schweizer, Public domain"
+        }
+      ]
+    },
+    {
+      "id": "mukawir",
+      "name": "Mukawir",
+      "arabic": "\u0645\u0643\u0627\u0648\u0631",
+      "kind": "historic",
+      "region": "Madaba",
+      "lat": 31.5674185,
+      "lng": 35.6241065,
+      "summary": "Hilltop fortress of Machaerus, built in the Herodian period east of the Dead Sea.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0645\u0643\u0627\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u062A\u0644\u060C \u0628\u064F\u0646\u064A\u062A \u0641\u064A \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u0647\u064A\u0631\u0648\u062F\u064A \u0634\u0631\u0642 \u0627\u0644\u0628\u062D\u0631 \u0627\u0644\u0645\u064A\u062A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Machaerus_Panorama.jpg/960px-Machaerus_Panorama.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Mukawir",
+          "credit": "Public domain"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Machaerus_during_sunset0.jpg/960px-Machaerus_during_sunset0.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Mukawir",
+          "credit": "Makeandtoss, CC0"
+        }
+      ]
+    },
+    {
+      "id": "pella",
+      "name": "Pella",
+      "arabic": "\u0637\u0628\u0642\u0629 \u0641\u062D\u0644",
+      "kind": "historic",
+      "region": "Irbid",
+      "lat": 32.4487695,
+      "lng": 35.6165162,
+      "summary": "Ancient city in the northern Jordan Valley, lived in from the Bronze Age into the Islamic period.",
+      "summaryAr": "\u0645\u062F\u064A\u0646\u0629 \u0642\u062F\u064A\u0645\u0629 \u0641\u064A \u0634\u0645\u0627\u0644 \u0648\u0627\u062F\u064A \u0627\u0644\u0623\u0631\u062F\u0646\u060C \u0633\u064F\u0643\u0646\u062A \u0645\u0646 \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u0628\u0631\u0648\u0646\u0632\u064A \u062D\u062A\u0649 \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Byzantine_Basilica.jpg/960px-Byzantine_Basilica.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Pella",
+          "credit": "Ben Churcher, Pella Project, University of Sydney, Australia, CC BY 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pella_Migdol_Temple_2001.jpg/960px-Pella_Migdol_Temple_2001.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Pella",
+          "credit": "Ben Churcher. Pella Project, University of Sydney, Australia., CC BY 3.0"
+        }
+      ]
+    },
+    {
+      "id": "petra",
+      "name": "Petra",
+      "arabic": "\u0627\u0644\u0628\u062A\u0631\u0627\u0621",
+      "kind": "historic",
+      "region": "Ma\u0027an",
+      "lat": 30.3220755,
+      "lng": 35.4515251,
+      "summary": "Nabataean city carved into the sandstone. The pin is at Al-Khazneh, the Treasury.",
+      "summaryAr": "\u0645\u062F\u064A\u0646\u0629 \u0646\u0628\u0637\u064A\u0629 \u0645\u062D\u0641\u0648\u0631\u0629 \u0641\u064A \u0627\u0644\u062D\u062C\u0631 \u0627\u0644\u0631\u0645\u0644\u064A. \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0639\u0646\u062F \u0627\u0644\u062E\u0632\u0646\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/960px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Petra",
+          "credit": "Azurfrog, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Petra_-_286630893.jpg/960px-Petra_-_286630893.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Petra",
+          "credit": "Douglas Perkins, CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": "qasr-abd",
+      "name": "Qasr al-Abd",
+      "arabic": "\u0642\u0635\u0631 \u0627\u0644\u0639\u0628\u062F",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.9129,
+      "lng": 35.751916,
+      "summary": "Hellenistic stone palace in the valley of Iraq al-Amir, west of Amman.",
+      "summaryAr": "\u0642\u0635\u0631 \u062D\u062C\u0631\u064A \u0647\u0644\u0651\u0646\u0633\u062A\u064A \u0641\u064A \u0648\u0627\u062F\u064A \u0639\u0631\u0627\u0642 \u0627\u0644\u0623\u0645\u064A\u0631 \u063A\u0631\u0628 \u0639\u0645\u0651\u0627\u0646.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Qasr_Al-Abd%2C_Hellenistic_palace_dating_from_approximately_200_BC%2C_Jordan_%2825414131268%29.jpg/960px-Qasr_Al-Abd%2C_Hellenistic_palace_dating_from_approximately_200_BC%2C_Jordan_%2825414131268%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr al-Abd",
+          "credit": "Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0"
+        }
+      ]
+    },
+    {
+      "id": "hallabat",
+      "name": "Qasr al-Hallabat",
+      "arabic": "\u0642\u0635\u0631 \u0627\u0644\u062D\u0644\u0627\u0628\u0627\u062A",
+      "kind": "historic",
+      "region": "Zarqa",
+      "lat": 32.092841,
+      "lng": 36.3279389,
+      "summary": "Roman fort later rebuilt as an Umayyad residence, with a mosque and baths beside it.",
+      "summaryAr": "\u062D\u0635\u0646 \u0631\u0648\u0645\u0627\u0646\u064A \u0623\u064F\u0639\u064A\u062F \u0628\u0646\u0627\u0624\u0647 \u0644\u0627\u062D\u0642\u0627\u064B \u0645\u0642\u0631\u0627\u064B \u0623\u0645\u0648\u064A\u0627\u064B\u060C \u0648\u0628\u062C\u0627\u0646\u0628\u0647 \u0645\u0633\u062C\u062F \u0648\u062D\u0645\u0651\u0627\u0645\u0627\u062A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Qasr_Al-Hallabat_%28Courtyard%29.jpg/960px-Qasr_Al-Hallabat_%28Courtyard%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr al-Hallabat",
+          "credit": "Bashar Tabbah, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Qasr_Al-Hallabat_mosque.jpg/960px-Qasr_Al-Hallabat_mosque.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr al-Hallabat",
+          "credit": "TheLastShot, Public domain"
+        }
+      ]
+    },
+    {
+      "id": "mshatta",
+      "name": "Qasr al-Mshatta",
+      "arabic": "\u0642\u0635\u0631 \u0627\u0644\u0645\u0634\u062A\u0649",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.7379357,
+      "lng": 36.0102195,
+      "summary": "Unfinished Umayyad palace near Queen Alia Airport, known for its carved stone facade.",
+      "summaryAr": "\u0642\u0635\u0631 \u0623\u0645\u0648\u064A \u0644\u0645 \u064A\u0643\u062A\u0645\u0644 \u0642\u0631\u0628 \u0645\u0637\u0627\u0631 \u0627\u0644\u0645\u0644\u0643\u0629 \u0639\u0644\u064A\u0627\u0621\u060C \u064A\u064F\u0639\u0631\u0641 \u0628\u0648\u0627\u062C\u0647\u062A\u0647 \u0627\u0644\u062D\u062C\u0631\u064A\u0629 \u0627\u0644\u0645\u0646\u062D\u0648\u062A\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D9%89_-_%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86_7.JPG/960px-%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D9%89_-_%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86_7.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr al-Mshatta",
+          "credit": "Randa107, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Facade_of_Qasr_Mshatta%2C_Umayyad%2C_8th_cent.%3B_Pergamon_Museum%2C_Berlin_%2811%29_%2828446129999%29.jpg/960px-Facade_of_Qasr_Mshatta%2C_Umayyad%2C_8th_cent.%3B_Pergamon_Museum%2C_Berlin_%2811%29_%2828446129999%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr al-Mshatta",
+          "credit": "Richard Mortel from Riyadh, Saudi Arabia, CC BY 2.0"
+        }
+      ]
+    },
+    {
+      "id": "azraq-castle",
+      "name": "Qasr Azraq",
+      "arabic": "\u0642\u0635\u0631 \u0627\u0644\u0623\u0632\u0631\u0642",
+      "kind": "historic",
+      "region": "Zarqa",
+      "lat": 31.8801761,
+      "lng": 36.8272558,
+      "summary": "Basalt fort in the Azraq oasis, used from Roman times into the early twentieth century.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0628\u0627\u0632\u0644\u062A\u064A\u0629 \u0641\u064A \u0648\u0627\u062D\u0629 \u0627\u0644\u0623\u0632\u0631\u0642\u060C \u0627\u0633\u062A\u064F\u062E\u062F\u0645\u062A \u0645\u0646 \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u0631\u0648\u0645\u0627\u0646\u064A \u062D\u062A\u0649 \u0623\u0648\u0627\u0626\u0644 \u0627\u0644\u0642\u0631\u0646 \u0627\u0644\u0639\u0634\u0631\u064A\u0646.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/QasrAlAzraq.jpg/960px-QasrAlAzraq.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr Azraq",
+          "credit": "Steffen Sledz ( Zone42 ), CC BY-SA 3.0"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Stone_door_-_Desert_castle_-_Jordan.jpeg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail_unscaled",
+          "alt": "Qasr Azraq",
+          "credit": "Akela NDE, CC BY-SA 2.0 fr"
+        }
+      ]
+    },
+    {
+      "id": "kharana",
+      "name": "Qasr Kharana",
+      "arabic": "\u0642\u0635\u0631 \u0627\u0644\u062E\u0631\u0627\u0646\u0629",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.7289512,
+      "lng": 36.4629709,
+      "summary": "Early Islamic desert residence, a square stone building with corner towers east of Amman.",
+      "summaryAr": "\u0645\u0642\u0631 \u0635\u062D\u0631\u0627\u0648\u064A \u0645\u0646 \u0623\u0648\u0627\u0626\u0644 \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u060C \u0645\u0628\u0646\u0649 \u062D\u062C\u0631\u064A \u0645\u0631\u0628\u0651\u0639 \u0628\u0623\u0628\u0631\u0627\u062C \u0641\u064A \u0632\u0648\u0627\u064A\u0627\u0647\u060C \u0634\u0631\u0642 \u0639\u0645\u0651\u0627\u0646.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Qasr_Kharana_in_Jordan.jpg/960px-Qasr_Kharana_in_Jordan.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr Kharana",
+          "credit": "High Contrast, CC BY 3.0 de"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Qasr_Kharana_courtyard.jpg/960px-Qasr_Kharana_courtyard.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qasr Kharana",
+          "credit": "Daniel Case, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "amra",
+      "name": "Qusayr Amra",
+      "arabic": "\u0642\u0635\u0631 \u0639\u0645\u0631\u0629",
+      "kind": "historic",
+      "region": "Zarqa",
+      "lat": 31.8018159,
+      "lng": 36.5875408,
+      "summary": "Umayyad desert bathhouse, a World Heritage site, painted with figural frescoes inside.",
+      "summaryAr": "\u062D\u0645\u0651\u0627\u0645 \u0623\u0645\u0648\u064A \u0641\u064A \u0627\u0644\u0635\u062D\u0631\u0627\u0621\u060C \u0648\u0647\u0648 \u0645\u0648\u0642\u0639 \u062A\u0631\u0627\u062B \u0639\u0627\u0644\u0645\u064A\u060C \u0648\u062F\u0627\u062E\u0644\u0647 \u062A\u0635\u0627\u0648\u064A\u0631 \u0645\u0631\u0633\u0648\u0645\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qusayr_Amra.jpg/960px-Qusayr_Amra.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Qusayr Amra",
+          "credit": "Daniel Case, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Qasr_Amra.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail_unscaled",
+          "alt": "Qusayr Amra",
+          "credit": "CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "roman-theatre",
+      "name": "Roman Theatre",
+      "arabic": "\u0627\u0644\u0645\u062F\u0631\u062C \u0627\u0644\u0631\u0648\u0645\u0627\u0646\u064A",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.9516226,
+      "lng": 35.9392889,
+      "summary": "Second-century theatre cut into the downtown hillside, facing Hashemite Plaza.",
+      "summaryAr": "\u0645\u0633\u0631\u062D \u0645\u0646 \u0627\u0644\u0642\u0631\u0646 \u0627\u0644\u062B\u0627\u0646\u064A \u0645\u062D\u0641\u0648\u0631 \u0641\u064A \u0633\u0641\u062D \u0648\u0633\u0637 \u0627\u0644\u0628\u0644\u062F\u060C \u0645\u0642\u0627\u0628\u0644 \u0627\u0644\u0633\u0627\u062D\u0629 \u0627\u0644\u0647\u0627\u0634\u0645\u064A\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Roman_theater_of_Amman_01.jpg/960px-Roman_theater_of_Amman_01.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Roman Theatre",
+          "credit": "Bernard Gagnon, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Amm%C3%A1n%2C_pohled_na_%C5%99%C3%ADmsk%C3%A9_divadlo.jpg/960px-Amm%C3%A1n%2C_pohled_na_%C5%99%C3%ADmsk%C3%A9_divadlo.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Roman Theatre",
+          "credit": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my..., CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "lot",
+      "name": "Sanctuary of Lot",
+      "arabic": "\u062F\u064A\u0631 \u0639\u064A\u0646 \u0639\u0628\u0627\u0637\u0629",
+      "kind": "sacred",
+      "region": "Karak",
+      "lat": 31.0461,
+      "lng": 35.5011,
+      "summary": "Byzantine monastery at Deir Ain Abata, on the slope above Ghor es-Safi.",
+      "summaryAr": "\u062F\u064A\u0631 \u0628\u064A\u0632\u0646\u0637\u064A \u0641\u064A \u0639\u064A\u0646 \u0639\u0628\u0627\u0637\u0629\u060C \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u062D\u062F\u0631 \u0641\u0648\u0642 \u063A\u0648\u0631 \u0627\u0644\u0635\u0627\u0641\u064A.",
+      "images": []
+    },
+    {
+      "id": "shaumari",
+      "name": "Shaumari Wildlife Reserve",
+      "arabic": "\u0645\u062D\u0645\u064A\u0629 \u0627\u0644\u0634\u0648\u0645\u0631\u064A",
+      "kind": "nature",
+      "region": "Zarqa",
+      "lat": 31.7446958,
+      "lng": 36.7825664,
+      "summary": "Fenced desert reserve near Azraq, set aside for Arabian oryx and other native animals.",
+      "summaryAr": "\u0645\u062D\u0645\u064A\u0629 \u0635\u062D\u0631\u0627\u0648\u064A\u0629 \u0645\u0633\u064A\u0651\u062C\u0629 \u0642\u0631\u0628 \u0627\u0644\u0623\u0632\u0631\u0642\u060C \u062E\u064F\u0635\u0635\u062A \u0644\u0644\u0645\u0647\u0627 \u0627\u0644\u0639\u0631\u0628\u064A \u0648\u062D\u064A\u0648\u0627\u0646\u0627\u062A \u0645\u062D\u0644\u064A\u0629 \u0623\u062E\u0631\u0649.",
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Shaumarinaturereserve.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail_unscaled",
+          "alt": "Shaumari Wildlife Reserve",
+          "credit": "Nickfraser at English Wikipedia, GFDL"
+        }
+      ]
+    },
+    {
+      "id": "shobak",
+      "name": "Shobak Castle",
+      "arabic": "\u0642\u0644\u0639\u0629 \u0627\u0644\u0634\u0648\u0628\u0643",
+      "kind": "historic",
+      "region": "Ma\u0027an",
+      "lat": 30.5314885,
+      "lng": 35.5609668,
+      "summary": "Crusader castle of Montreal, standing on the hill at the heart of Shobak.",
+      "summaryAr": "\u0642\u0644\u0639\u0629 \u0645\u0648\u0646\u062A\u0631\u064A\u0627\u0644 \u0627\u0644\u0635\u0644\u064A\u0628\u064A\u0629\u060C \u062A\u0642\u0648\u0645 \u0639\u0644\u0649 \u0627\u0644\u062A\u0644 \u0641\u064A \u0642\u0644\u0628 \u0627\u0644\u0634\u0648\u0628\u0643.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Montreal_Castle_Visitor_center.jpg/960px-Montreal_Castle_Visitor_center.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Shobak Castle",
+          "credit": "Bernard Gagnon, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Montreal_Castle_02.jpg/960px-Montreal_Castle_02.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Shobak Castle",
+          "credit": "Bernard Gagnon, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "deir-alla",
+      "name": "Tell Deir Alla",
+      "arabic": "\u062A\u0644 \u062F\u064A\u0631 \u0639\u0644\u0627",
+      "kind": "historic",
+      "region": "Balqa",
+      "lat": 32.1969599,
+      "lng": 35.6211243,
+      "summary": "Settlement mound in the Jordan Valley, with Late Bronze and Iron Age remains.",
+      "summaryAr": "\u062A\u0644 \u0627\u0633\u062A\u064A\u0637\u0627\u0646 \u0641\u064A \u0648\u0627\u062F\u064A \u0627\u0644\u0623\u0631\u062F\u0646\u060C \u0641\u064A\u0647 \u0628\u0642\u0627\u064A\u0627 \u0645\u0646 \u0627\u0644\u0639\u0635\u0631 \u0627\u0644\u0628\u0631\u0648\u0646\u0632\u064A \u0627\u0644\u0645\u062A\u0623\u062E\u0631 \u0648\u0627\u0644\u062D\u062F\u064A\u062F\u064A.",
+      "images": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/en/e/e7/Deir_Alla.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail_unscaled",
+          "alt": "Tell Deir Alla",
+          "credit": "Fair use"
+        }
+      ]
+    },
+    {
+      "id": "umm-jimal",
+      "name": "Umm el-Jimal",
+      "arabic": "\u0623\u0645 \u0627\u0644\u062C\u0645\u0627\u0644",
+      "kind": "historic",
+      "region": "Mafraq",
+      "lat": 32.3285034,
+      "lng": 36.3659517,
+      "summary": "Black-basalt town of the northern desert, from the Nabataean, Roman, and Byzantine periods.",
+      "summaryAr": "\u0628\u0644\u062F\u0629 \u0645\u0646 \u0627\u0644\u0628\u0627\u0632\u0644\u062A \u0627\u0644\u0623\u0633\u0648\u062F \u0641\u064A \u0627\u0644\u0635\u062D\u0631\u0627\u0621 \u0627\u0644\u0634\u0645\u0627\u0644\u064A\u0629\u060C \u0645\u0646 \u0627\u0644\u0639\u0635\u0648\u0631 \u0627\u0644\u0646\u0628\u0637\u064A\u0629 \u0648\u0627\u0644\u0631\u0648\u0645\u0627\u0646\u064A\u0629 \u0648\u0627\u0644\u0628\u064A\u0632\u0646\u0637\u064A\u0629.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Uejhousexviii.jpg/960px-Uejhousexviii.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Umm el-Jimal",
+          "credit": "Herrmoody at English Wikipedia, Public domain"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Looking_east.JPG/960px-Looking_east.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Umm el-Jimal",
+          "credit": "M1st91, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "umm-qais",
+      "name": "Umm Qais",
+      "arabic": "\u0623\u0645 \u0642\u064A\u0633",
+      "kind": "historic",
+      "region": "Irbid",
+      "lat": 32.6540334,
+      "lng": 35.6844601,
+      "summary": "Hilltop ruins of Gadara, looking over the Yarmouk valley and the north Jordan Valley.",
+      "summaryAr": "\u0623\u0637\u0644\u0627\u0644 \u062C\u062F\u0627\u0631\u0627 \u0639\u0644\u0649 \u0627\u0644\u062A\u0644\u060C \u062A\u0637\u0644 \u0639\u0644\u0649 \u0648\u0627\u062F\u064A \u0627\u0644\u064A\u0631\u0645\u0648\u0643 \u0648\u0634\u0645\u0627\u0644 \u0648\u0627\u062F\u064A \u0627\u0644\u0623\u0631\u062F\u0646.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Modern_Umm_Qais%2C_Jordan.jpg/960px-Modern_Umm_Qais%2C_Jordan.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Umm Qais",
+          "credit": "Daniel Case, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Umm_Qais-13.jpg/960px-Umm_Qais-13.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Umm Qais",
+          "credit": "David Bjorgen, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "umm-rasas",
+      "name": "Umm ar-Rasas",
+      "arabic": "\u0623\u0645 \u0627\u0644\u0631\u0635\u0627\u0635",
+      "kind": "historic",
+      "region": "Amman",
+      "lat": 31.5052644,
+      "lng": 35.9213757,
+      "summary": "Roman fort and Byzantine town, a World Heritage site known for its mosaics and stylite tower.",
+      "summaryAr": "\u062D\u0635\u0646 \u0631\u0648\u0645\u0627\u0646\u064A \u0648\u0628\u0644\u062F\u0629 \u0628\u064A\u0632\u0646\u0637\u064A\u0629\u060C \u0645\u0648\u0642\u0639 \u062A\u0631\u0627\u062B \u0639\u0627\u0644\u0645\u064A \u064A\u064F\u0639\u0631\u0641 \u0628\u0641\u0633\u064A\u0641\u0633\u0627\u0626\u0647 \u0648\u0628\u0631\u062C \u0627\u0644\u0639\u0645\u0648\u062F\u064A.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Umm_ar-Rasas_Arcs.jpg/960px-Umm_ar-Rasas_Arcs.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Umm ar-Rasas",
+          "credit": "Bashar Tabbah, CC BY-SA 4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Umm_Rasas_House_ruins.JPG/960px-Umm_Rasas_House_ruins.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Umm ar-Rasas",
+          "credit": "Daniel Kirk, Public domain"
+        }
+      ]
+    },
+    {
+      "id": "wadi-rum",
+      "name": "Wadi Rum",
+      "arabic": "\u0648\u0627\u062F\u064A \u0631\u0645",
+      "kind": "nature",
+      "region": "Aqaba",
+      "lat": 29.5733,
+      "lng": 35.42,
+      "summary": "Protected desert of sandstone mountains and sand valleys. The pin is the visitor center.",
+      "summaryAr": "\u0645\u062D\u0645\u064A\u0629 \u0635\u062D\u0631\u0627\u0648\u064A\u0629 \u0645\u0646 \u062C\u0628\u0627\u0644 \u0627\u0644\u062D\u062C\u0631 \u0627\u0644\u0631\u0645\u0644\u064A \u0648\u0648\u062F\u064A\u0627\u0646 \u0627\u0644\u0631\u0645\u0644. \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0639\u0646\u062F \u0645\u0631\u0643\u0632 \u0627\u0644\u0632\u0648\u0627\u0631.",
+      "images": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mountain_in_Wadi_Rum%2C_Jordan.jpg/960px-Mountain_in_Wadi_Rum%2C_Jordan.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Wadi Rum",
+          "credit": "Daniel Case, CC BY-SA 3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wadi_Rum_13.jpg/960px-Wadi_Rum_13.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=imageinfo\u0026utm_content=thumbnail",
+          "alt": "Wadi Rum",
+          "credit": "Tom Corser, CC BY-SA 3.0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "Cgd8bo1tOlU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\source\\repos\\jordan-heritage\\jordan-heritage.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\fsharp.core\\11.0.102\\fsharp.core.11.0.102.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.aspnetcore.mvc.razor.extensions\\6.0.0\\microsoft.aspnetcore.mvc.razor.extensions.6.0.0.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.aspnetcore.mvc.razor.runtimecompilation\\10.0.16\\microsoft.aspnetcore.mvc.razor.runtimecompilation.10.0.16.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.aspnetcore.razor.language\\6.0.0\\microsoft.aspnetcore.razor.language.6.0.0.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.codeanalysis.analyzers\\3.3.2\\microsoft.codeanalysis.analyzers.3.3.2.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.codeanalysis.common\\4.0.0\\microsoft.codeanalysis.common.4.0.0.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.codeanalysis.csharp\\4.0.0\\microsoft.codeanalysis.csharp.4.0.0.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.codeanalysis.razor\\6.0.0\\microsoft.codeanalysis.razor.6.0.0.nupkg.sha512",
+    "C:\\Users\\user\\AppData\\Local\\Temp\\cursor-sandbox-cache\\031b9f7e9fb9939c84f2cd702354a311\\nuget\\microsoft.extensions.dependencymodel\\10.0.16\\microsoft.extensions.dependencymodel.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

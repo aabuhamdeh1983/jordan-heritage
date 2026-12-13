@@ -1,0 +1,14 @@
+<linker>
+  <assembly fullname="jordan-heritage">
+    <resource name="FSharpSignatureData.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpOptimizationData.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.jordan-heritage" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.jordan-heritage" action="remove"></resource>
+  </assembly>
+</linker>
